@@ -1,6 +1,6 @@
 module github.com/na4ma4/crtsh-ls
 
-go 1.20
+go 1.25.0
 
 require (
 	github.com/na4ma4/go-timestring v0.3.0
@@ -8,7 +8,7 @@ require (
 	github.com/spf13/cobra v1.8.0
 	github.com/spf13/viper v1.18.2
 	go.uber.org/multierr v1.11.0
-	golang.org/x/text v0.14.0
+	golang.org/x/text v0.39.0
 	google.golang.org/protobuf v1.33.0
 )
 
